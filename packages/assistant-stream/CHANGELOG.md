@@ -1,5 +1,13 @@
 # assistant-stream
 
+## 0.3.66
+
+### Patch Changes
+
+- [#11695](https://github.com/assistant-ui/assistant-ui/pull/11695) [`09a14d6`](https://github.com/assistant-ui/assistant-ui/commit/09a14d63714ec0e1a993c066c28a18bafa62783c) - clarify how `SSEEventDecoder` distinguishes an empty event name from a missing field and how to dispatch both as `message` ([@chrikrah](https://github.com/chrikrah))
+
+- [#11818](https://github.com/assistant-ui/assistant-ui/pull/11818) [`ad65368`](https://github.com/assistant-ui/assistant-ui/commit/ad6536816f73950c3094eb2092d8f4bb0cb4c25e) - keep Unicode characters intact at the preview limit in decoder warnings and errors. ([@okisdev](https://github.com/okisdev))
+
 ## 0.3.65
 
 ### Patch Changes

@@ -1,5 +1,13 @@
 # assistant-ui
 
+## 0.0.147
+
+### Patch Changes
+
+- [#11745](https://github.com/assistant-ui/assistant-ui/pull/11745) [`fe2577a`](https://github.com/assistant-ui/assistant-ui/commit/fe2577a7a966e5406c4818f9b10068f71e601fbe) - fix: `assistant-ui info` reports the package manager version on Windows ([@septilex](https://github.com/septilex))
+
+- [#11700](https://github.com/assistant-ui/assistant-ui/pull/11700) [`456907d`](https://github.com/assistant-ui/assistant-ui/commit/456907d57223213e761f3c27ade493aab645f91b) - fix: `assistant-ui --version` prints the CLI version, and `cloud login --no-open` and `cloud setup --no-open` no longer open a browser ([@okisdev](https://github.com/okisdev))
+
 ## 0.0.146
 
 ### Patch Changes
